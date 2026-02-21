@@ -1,0 +1,115 @@
+/* Style général et mise en page */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    /* arrière-plan couleur uni sombre */
+    background: #121212;
+    color: #eee;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background: rgba(0, 0, 0, 0.75); /* semi-transparent pour lire le texte */
+    padding: 2rem;
+    border-radius: 8px;
+    width: 100%;
+    max-width: none;
+    min-height: 100vh;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    color: #c59d5f; /* couleur accent professionnelle */
+}
+
+#subjectsContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+.subject-block {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    padding: 0.75rem;
+    background: #1e1e1e;
+    border: 1px solid #333;
+    border-radius: 5px;
+    align-items: center;
+}
+
+.subject-block input {
+    padding: 0.5rem;
+    border: 1px solid #444;
+    border-radius: 4px;
+    background: #222;
+    color: #fff;
+}
+
+.subject-block .input-subject {
+    flex: 2 1 150px;
+}
+
+.subject-block .input-grade,
+.subject-block .input-coeff {
+    flex: 1 1 80px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+}
+
+.btn {
+    padding: 0.6rem 1.2rem;
+    background: #c59d5f;
+    border: none;
+    border-radius: 4px;
+    color: #000;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #a47d3d;
+}
+
+.btn-delete {
+    background: #800;
+    color: #fff;
+}
+
+#resultArea {
+    text-align: center;
+    margin-top: 1rem;
+}
+
+#resultArea.fail {
+    color: #f55;
+}
+
+/* couleur verte pour moyenne admise */
+#resultArea:not(.fail) {
+    color: #8f8;
+}
+
+.hidden {
+    display: none;
+}
